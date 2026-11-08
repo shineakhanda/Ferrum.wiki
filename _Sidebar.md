@@ -1,6 +1,6 @@
 **Ferrum**
 
-- [[Home.md]]
+- [[Home]]
 - [[Installation]]
 - [[Settings]]
 - [[Performance Guide]]
